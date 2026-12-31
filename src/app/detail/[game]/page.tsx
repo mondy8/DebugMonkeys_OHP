@@ -1,10 +1,10 @@
 import { Suspense } from "react";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import parse from "html-react-parser";
 import StatusButton from "@/app/_components/StatusButton";
 import Spinner from "@/app/_components/Spinner";
 import { getGameData } from "@/app/_functions/getGamedata";
+import { parseArticle } from "@/app/_functions/parseArticle";
 import { details } from "@/types/cms-types";
 
 type Props = {
@@ -51,7 +51,7 @@ export default async function GameDetail({ params }: Props) {
         )}
         <div className="mx-auto grid max-w-screen-xl p-5 pt-8 md:grid-cols-[70%_1fr] md:gap-x-20 md:p-10 lg:p-14">
           <article className="prose w-full max-w-full prose-h2:text-3xl prose-img:rounded-md lg:prose-h2:text-4xl">
-            {parse(articleJoined)}
+            {parseArticle(articleJoined)}
           </article>
           <aside className=" mt-10 text-gray-800 md:mt-0">
             <div className="sticky top-24">
@@ -106,6 +106,7 @@ export default async function GameDetail({ params }: Props) {
                     href={`/pdf/instruction_${data.id}.pdf`}
                     className="inline-block font-bold underline hover:no-underline"
                     target="_blank"
+                    rel="noopener noreferrer"
                   >
                     説明書を読む
                     <Image
