@@ -13,26 +13,27 @@
     "generate:cms types": "microcms-typescript src/schema src/types/cms-types.ts"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.3",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "server-only": "0.0.1"
   },
   "devDependencies": {
     "@headlessui/react": "^1.7.19",
-    "@markuplint/jsx-parser": "^5.6.1",
-    "@markuplint/react-spec": "^5.6.1",
+    "@markuplint/jsx-parser": "5.11.0",
+    "@markuplint/react-spec": "5.11.0",
     "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^20.19.43",
-    "@types/react": "^18.3.31",
+    "@types/react": "^18.3.33",
     "@types/react-dom": "^18.3.7",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.4.6",
-    "html-react-parser": "^5.2.17",
-    "markuplint": "5.6.1",
+    "eslint-config-next": "16.5.3",
+    "html-react-parser": "6.1.15",
+    "markuplint": "5.11.0",
     "microcms-js-sdk": "^3.6.0",
     "microcms-typescript": "^1.1.2",
-    "postcss": "^8.5.33",
-    "prettier": "^3.10.1",
+    "postcss": "8.5.35",
+    "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "^0.5.14",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3"

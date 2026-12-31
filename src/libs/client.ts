@@ -1,9 +1,13 @@
-import { createClient } from 'microcms-js-sdk';
+// NOTE: APIキーを扱うためサーバー側専用。CCから import するとビルドエラーになる。
+import "server-only";
+import { createClient } from "microcms-js-sdk";
 
-if (!process.env.MICROCMS_SERVICE_DOMAIN) throw new Error("MICROCMS_SERVICE_DOMAIN is required");
-if (!process.env.MICROCMS_API_KEY) throw new Error("MICROCMS_API_KEY is required");
+if (!process.env.MICROCMS_SERVICE_DOMAIN)
+  throw new Error("MICROCMS_SERVICE_DOMAIN is required");
+if (!process.env.MICROCMS_API_KEY)
+  throw new Error("MICROCMS_API_KEY is required");
 
 export const client = createClient({
-  serviceDomain: process.env.MICROCMS_SERVICE_DOMAIN, 
+  serviceDomain: process.env.MICROCMS_SERVICE_DOMAIN,
   apiKey: process.env.MICROCMS_API_KEY,
 });

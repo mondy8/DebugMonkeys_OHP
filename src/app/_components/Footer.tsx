@@ -8,6 +8,7 @@ export default async function Footer() {
         <Link
           href="https://twitter.com/debug_monkeys"
           target="_blank"
+          rel="noopener noreferrer"
           className="transition-transform hover:-translate-y-1"
         >
           <Image
@@ -20,6 +21,7 @@ export default async function Footer() {
         <Link
           href="https://note.com/debug_monkeys"
           target="_blank"
+          rel="noopener noreferrer"
           className="transition-transform hover:-translate-y-1"
         >
           <Image
